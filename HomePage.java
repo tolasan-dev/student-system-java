@@ -67,14 +67,11 @@ public class HomePage extends JFrame {
         });
 
 
+
+
         studentButton.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
-
-//                Studenthomepage studenthomepage = new Studenthomepage();
-//                studenthomepage.setVisible(true);
-//                dispose();
-
 
                 AllStudentResult allStudentResult = new AllStudentResult();
                 allStudentResult.setVisible(true);
